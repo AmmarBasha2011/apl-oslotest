@@ -1,0 +1,20 @@
+{
+  "name": "oslotest",
+  "package": "oslotest",
+  "version": "1.0.0",
+  "title": "مكتبة oslotest — مكتبة oslotest للغة APL للغة APL",
+  "description": "مكتبة oslotest للغة APL. كلمات عربية للغة APL تلف حزمة oslotest.",
+  "entry": "oslotest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oslotest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oslotest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oslotest"
+}
